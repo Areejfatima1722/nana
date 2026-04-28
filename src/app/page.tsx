@@ -5,9 +5,9 @@ export default function Page() {
   const [page, setPage] = useState("home");
 
   const img = {
-    home: "/images/home.jpg",
-    about: "/images/about.jpg",
-    contact: "/images/contact.jpg",
+    home: "home.jpg",
+    about: "about.jpg",
+    contact: "6.jpg",
   };
 
   const Header = () => (
@@ -38,7 +38,7 @@ export default function Page() {
   );
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-r from-blue-400 to-purple-500 text-white">
+    <div className="min-h-screen flex flex-col bg-linear-to-r from-blue-400 to-purple-500 text-white">
       <Header />
 
       <div className="flex-1 p-6 flex items-center justify-center">
